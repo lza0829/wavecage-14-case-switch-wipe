@@ -49,6 +49,9 @@ int main(int argc, char** argv) {
     if (a == "--case" && i + 1 < argc) case_id = argv[++i];
     else if (a == "--format" && i + 1 < argc) format = argv[++i];
     else if (a == "--time-limit-ms" && i + 1 < argc) time_limit = std::atof(argv[++i]);
+    else if (a == "--sanitize") {
+      // 后端在净化二进制调用时追加的显式标记；真实净化身份仍以编译期宏为准。
+    }
     else if (a == "--list") {
       for (const auto& c : wavecage::all_cases()) {
         std::cout << c.id << "\t" << c.title_zh << "\n";

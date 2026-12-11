@@ -1,17 +1,14 @@
-node_modules/
+# 运行期数据（轮次档案/归档账册/班次）
+data-run/
+# C++ 构建产物
+cpp/build-normal/
+cpp/build-asan/
+# Python 依赖与虚拟环境
+.venv/
+.pylibs/
 __pycache__/
 *.pyc
-.venv/
-.pytest_cache/
-data/
-data-run/
-data-smoke/
-data-live/
-*.log
-.DS_Store
-cpp/build/
-frontend/dist/
-*.o
-*.a
-*.so
-*.exe
+# Node / 前端构建
+node_modules/
+dist/
+.npm-cache/
